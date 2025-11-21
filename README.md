@@ -4,12 +4,27 @@
 
 On an Arch-based distribution as root, run the following:
 
+Clone the repository:
+
+	git clone https://github.com/michtra/LARBS.git
+	cd LARBS
+
+Change the following variables in `static/larbs.sh`:
 ```
-curl -LO larbs.xyz/larbs.sh
-sh larbs.sh
+dotfilesrepo="https://github.com/michtra/voidrice.git"
+progsfile="https://raw.githubusercontent.com/michtra/LARBS/master/static/progs.csv"
 ```
 
-That's it.
+**Note:** You can specify a branch for the dotfiles repository by appending `#branch` to the URL:
+```
+https://github.com/michtra/voidrice.git#desktop
+```
+If no branch is specified, it defaults to `master`.
+
+
+Run the installation script:
+
+	sh static/larbs.sh
 
 ## What is LARBS?
 
@@ -22,7 +37,7 @@ with a fully configured diving-board for work or more customization.
 ## Customization
 
 By default, LARBS uses the programs [here in progs.csv](static/progs.csv) and installs
-[my dotfiles repo (voidrice) here](https://github.com/lukesmithxyz/voidrice),
+[my dotfiles repo (voidrice) here](https://github.com/michtra/voidrice),
 but you can easily change this by either modifying the default variables at the
 beginning of the script or giving the script one of these options:
 
